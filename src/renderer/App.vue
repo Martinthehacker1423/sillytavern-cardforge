@@ -26,7 +26,7 @@
         <div class="sidebar__logo">
           <div class="sidebar__logo-text" style="font-size:15px">
             角色卡锻造炉
-            <span class="sub">v7.0</span>
+            <span class="sub">v{{ appVersion }}</span>
           </div>
         </div>
 
@@ -251,6 +251,9 @@ const cardStore = useCardStore();
 const apiStore = useApiStore();
 const appStore = useAppStore();
 const niangStore = useAiNiangStore();
+
+// 应用版本号（Vite 构建时从 package.json 注入，随每次 bump 自动同步）
+const appVersion = __APP_VERSION__;
 
 // 错误日志弹窗
 const showErrorLog = ref(false);
