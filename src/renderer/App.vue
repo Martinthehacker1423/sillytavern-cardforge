@@ -26,7 +26,7 @@
         <div class="sidebar__logo">
           <div class="sidebar__logo-text" style="font-size:15px">
             角色卡锻造炉
-            <span class="sub">v5.0</span>
+            <span class="sub">v7.0</span>
           </div>
         </div>
 
